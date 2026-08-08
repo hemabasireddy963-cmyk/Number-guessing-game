@@ -1,0 +1,42 @@
+========================================
+     NUMBER GUESSING GAME
+========================================
+
+I have selected a number between 1 and 100.
+
+Example 1
+
+Enter your guess: 25
+Too Low! Try Again.
+
+Enter your guess: 75
+Too High! Try Again.
+
+Enter your guess: 50
+
+Congratulations!
+You guessed the correct number.
+Total Attempts: 3
+
+----------------------------------------
+
+Example 2
+
+Enter your guess: abc
+Please enter a valid integer.
+
+----------------------------------------
+
+Example 3
+
+Enter your guess: 40
+Too Low! Try Again.
+
+Enter your guess: 60
+Too High! Try Again.
+
+Enter your guess: 55
+
+Congratulations!
+You guessed the correct number.
+Total Attempts: 3

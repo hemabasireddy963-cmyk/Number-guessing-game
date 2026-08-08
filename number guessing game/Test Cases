@@ -1,0 +1,57 @@
+Test Case 1
+
+Input:
+Secret Number = 50
+Guess = 30
+
+Expected Output:
+Too Low! Try Again.
+
+-------------------------------------
+
+Test Case 2
+
+Input:
+Secret Number = 50
+Guess = 80
+
+Expected Output:
+Too High! Try Again.
+
+-------------------------------------
+
+Test Case 3
+
+Input:
+Secret Number = 50
+Guess = 50
+
+Expected Output:
+Congratulations!
+You guessed the correct number.
+Total Attempts: 1
+
+-------------------------------------
+
+Test Case 4
+
+Input:
+Guess = abc
+
+Expected Output:
+Please enter a valid integer.
+
+-------------------------------------
+
+Test Case 5
+
+Input:
+Secret Number = 75
+Guesses = 20, 50, 70, 75
+
+Expected Output:
+Too Low!
+Too Low!
+Too Low!
+Congratulations!
+Total Attempts: 4
